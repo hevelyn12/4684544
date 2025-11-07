@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Painel Administrativo</h1>
+    <form id="login">
+        <label>Senha:</label>
+        <input type="password" id="senha">
+        <button type="submit">Entrar</button>
+    </form>
+    <div id="admin-content" style="display:none;">
+        <h2>Gerenciar Produtos</h2>
+        <input type="text" placeholder="Bio do produto">
+        <input type="file" accept="image/*" placeholder="Carregar foto">
+        <h2>Formas de Pagamento (3 opções)</h2>
+        <input type="text" placeholder="Pagamento 1 (ex: Pix)">
+        <input type="file" accept="image/*" placeholder="QR Code">
+        <!-- Repita para 2 e 3 -->
+    </div>
+    <script>
+        document.getElementById('login').addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (document.getElementById('senha').value === 'hevelyn12%') {
+                document.getElementById('admin-content').style.display = 'block';
+            } else {
+                alert('Senha incorreta');
+            }
+        });
+    </script>
+</body>
+</html>
